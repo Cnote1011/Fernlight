@@ -1,0 +1,4 @@
+{
+  "payload": "{\"version\":\"1.2\",\"notes\":\"Works with Android 14 to 16 and Fire OS 14 and 16. Fernlight can now update itself.\",\"android\":{\"code\":3,\"file\":\"fernlight.apk\",\"size\":672614,\"sha256\":\"dc6b3d44f2b4ee1b39d2fe11f5c893b11ed9c3e555803c043c1d5b2e8277c6b1\"},\"windows\":{\"file\":\"Fernlight-Setup.exe\",\"size\":149268442,\"sha256\":\"d29d03f05270b9af370fbb4d06096260dd856b073e84bff9667bfaa4a9220a42\"}}",
+  "signature": "304502210090bb0f0fda003f196b9a07e34764f357ffa2e3d6e683db09b318d185f21e251202202f3c91c48fb336d6fecfc497b02db47acaf81d90603f36eda0bd3265dd8d5798"
+}
